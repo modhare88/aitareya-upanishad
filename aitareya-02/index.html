@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 2: Adhyāya 2 — The Three Births — Aitareya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Aitareya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ वाङ्मे मनसि प्रतिष्ठिता ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Aitareya</span><span class="bl-mr lang-mr">ऐतरेय</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 2 — The Three Births</span><span class="bl-mr lang-mr">अध्याय 2 — तीन जन्म</span></span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 2 — The Three Births</span><span class="bl-mr lang-mr">अध्याय 2 — तीन जन्म</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">द्वितीयोऽध्यायः</div>
+<p class="meta">The self born in the father, born of the mother, and born again; Vāmadeva&#x27;s knowledge in the womb · Units 2.1–2.6 &middot; 6 mantras</p>
+<div class="lang-en"><div class="trans-label">English</div><p>The second adhyāya turns from cosmic creation to the one creation each person undergoes repeatedly. Its doctrine is the three births (2.1): a man first bears himself as seed within his own body — &#x27;what is called seed is his own self, gathered from all his limbs&#x27; — and places it in the woman; that is the first birth. Born from the mother, the child is reared as the father&#x27;s own self continued in the world, appointed to the sacred duties by which these worlds are sustained; that is the second birth. And when the father, having done what was to be done and reached old age, departs, he is born again; that is the third.</p><p>The adhyāya&#x27;s heart is its witness. &#x27;While still in the womb, I came to know all the births of the gods&#x27; — so sings the seer Vāmadeva, quoted here from the Ṛgveda (2.5): a hundred iron fortresses guarded him, and like a hawk he broke through by knowledge. The text&#x27;s comment is terse and total: Vāmadeva, having known this, &#x27;rose upward from this world, and in that world became immortal&#x27; (2.6) — the three births are a chain only for the one who does not know what is being born.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दुसरा अध्याय वैश्विक सृष्टीकडून त्या एका सृष्टीकडे वळतो जी प्रत्येक माणूस पुनःपुन्हा अनुभवतो. त्याचा सिद्धान्त म्हणजे तीन जन्म (2.1): माणूस प्रथम स्वतःला आपल्याच शरीरात बीज म्हणून धारण करतो — &#x27;ज्याला बीज म्हणतात ते त्याचे स्वतःचेच आत्मस्वरूप आहे, त्याच्या सर्व अंगांमधून गोळा झालेले&#x27; — आणि ते स्त्रीमध्ये ठेवतो; तो पहिला जन्म. आईपासून जन्मलेले मूल हे जगात पुढे चालू राहिलेला पित्याचा स्वतःचाच आत्मा म्हणून वाढवले जाते, ज्या पवित्र कर्तव्यांनी हे लोक टिकवले जातात त्या कर्तव्यांसाठी नियुक्त केलेले; तो दुसरा जन्म. आणि जेव्हा पिता, करायचे ते करून व वृद्धत्वाला पोहोचून, निघतो, तेव्हा तो पुन्हा जन्मतो; तो तिसरा.</p><p>अध्यायाचे हृदय म्हणजे त्याचा साक्षीदार. &#x27;गर्भात असतानाच मला देवांचे सर्व जन्म कळले&#x27; — असे ऋषी वामदेव गातो, येथे ऋग्वेदातून उद्धृत (2.5): शंभर लोखंडी किल्ले त्याचे रक्षण करीत होते, आणि ससाण्याप्रमाणे तो ज्ञानाने त्यांतून बाहेर पडला. ग्रंथाचे भाष्य संक्षिप्त आणि संपूर्ण आहे: वामदेव, हे जाणून, &#x27;या लोकातून वर उठला, आणि त्या लोकात अमर झाला&#x27; (2.6) — तीन जन्म ही शृंखला केवळ त्याच्यासाठी आहे ज्याला काय जन्मते आहे हे कळत नाही.</p></div>
+<ul class="themes lang-en"><li>The three births of a person (2.1)</li><li>The seed as the father&#x27;s own self (2.1–2.3)</li><li>The son as the self continued, appointed to duty (2.3–2.4)</li><li>Vāmadeva: &#x27;while still in the womb I knew&#x27; (2.5)</li><li>The hawk breaks the hundred iron fortresses (2.5)</li><li>Knowing this, he rose and became immortal (2.6)</li></ul><ul class="themes lang-mr"><li>माणसाचे तीन जन्म (2.1)</li><li>बीज म्हणजे पित्याचा स्वतःचाच आत्मा (2.1–2.3)</li><li>पुत्र म्हणजे पुढे चालू राहिलेला आत्मा, कर्तव्यासाठी नियुक्त (2.3–2.4)</li><li>वामदेव: &#x27;गर्भात असतानाच मला कळले&#x27; (2.5)</li><li>ससाणा शंभर लोखंडी किल्ले फोडतो (2.5)</li><li>हे जाणून तो उठला आणि अमर झाला (2.6)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="29"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">mantra</span><span class="bl-mr lang-mr">मंत्र</span> <input name="k" type="number" min="1" max="29" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Mantras</span><span class="bl-mr lang-mr">मंत्र</span></h2>
+
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 2.1</span><span class="bl-mr lang-mr">मंत्र 2.1</span></span>
+  <span><span class="deva verse-first">पुरुषे ह वा अयमादितो गर्भो भवति यदेतद्रेतः ।</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 2.2</span><span class="bl-mr lang-mr">मंत्र 2.2</span></span>
+  <span><span class="deva verse-first">तत्स्त्रिया आत्मभूयं गच्छति यथा स्वमङ्गं तथा ।</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 2.3</span><span class="bl-mr lang-mr">मंत्र 2.3</span></span>
+  <span><span class="deva verse-first">सा भावयित्री भावयितव्या भवति ।</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 2.4</span><span class="bl-mr lang-mr">मंत्र 2.4</span></span>
+  <span><span class="deva verse-first">सोऽस्यायमात्मा पुण्येभ्यः कर्मेभ्यः प्रतिधीयते ।</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 2.5</span><span class="bl-mr lang-mr">मंत्र 2.5</span></span>
+  <span><span class="deva verse-first">एवं संसरन्नवस्थाभिव्यक्तित्रयेण जन्ममरणप्रबन्धारूढः सर्वो लोकः संसारमसुद्रे निपतितः कतञ्चिद्यदा श्रुत्युक्तमात्मानं विजानाति यस्यां कस्याञ्चिदवस्थायां तदैव मुक्तसर्वसंसारबन्धनः कृतकृत्यो भवतीति</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 2.6</span><span class="bl-mr lang-mr">मंत्र 2.6</span></span>
+  <span><span class="deva verse-first">स एवं विद्वानस्माच्छरीरभेदादूर्ध्वमुत्क्रम्यामुष्मिन् स्वर्गे लोके सर्वान् कामानाप्त्वामृतः समभवत्समभवत् ॥ २.६ ॥</span></span>
+</a>
+<div class="pagenav"><a href="../aitareya-01/index.html"><div class="lbl">&larr; Previous kha&#x1e47;&#x1e0d;a</div><div>Adhyāya 1 — Creation and the Entry of the Self</div></a><a class="next" href="../aitareya-03/index.html"><div class="lbl">Next kha&#x1e47;&#x1e0d;a &rarr;</div><div>Adhyāya 3 — Prajñānaṁ Brahma</div></a></div>
+
+<div class="jayjay end deva">॥ वाङ्मे मनसि प्रतिष्ठिता ॥</div>
+<div class="footer"><span class="bl-en lang-en">Aitareya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">ऐतरेय उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'aitareya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

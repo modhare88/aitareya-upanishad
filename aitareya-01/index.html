@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 1: Adhyāya 1 — Creation and the Entry of the Self — Aitareya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> Aitareya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ वाङ्मे मनसि प्रतिष्ठिता ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Aitareya</span><span class="bl-mr lang-mr">ऐतरेय</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 1 — Creation and the Entry of the Self</span><span class="bl-mr lang-mr">अध्याय 1 — सृष्टी आणि आत्म्याचा प्रवेश</span></span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 1 — Creation and the Entry of the Self</span><span class="bl-mr lang-mr">अध्याय 1 — सृष्टी आणि आत्म्याचा प्रवेश</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">प्रथमोऽध्यायः</div>
+<p class="meta">Ātmā vā idam eka evāgra āsīt; the worlds, the cosmic Person, hunger, food, and the door by which the Self enters · Units 1.1.1–1.3.14 &middot; 23 mantras</p>
+<div class="lang-en"><div class="trans-label">English</div><p>The Aitareya opens with the most economical creation account in the Upaniṣads: &#x27;The Self, verily, was this (universe) alone in the beginning; nothing else whatsoever winked. It thought: let me now create worlds&#x27; (1.1.1). The worlds it creates are four and strange — ambhas, the waters above the sky; marīci, the region of light-rays; mara, the mortal earth; āpaḥ, the waters below (1.1.2) — and from the waters it draws out a Puruṣa and broods over him, as over an egg, until his openings break forth: mouth and speech and fire, nostrils and breath and wind, eyes and sight and sun, down to the heart and mind and moon, and the navel, the downward breath, and Death (1.2.1–3). Cosmos and person are one diagram read in two directions.</p><p>The second half of the adhyāya is about eating. The deities, once placed, are seized by hunger and thirst and demand food; the Self fashions forms — cow, horse, man — and in each, the senses try and fail to grasp the food that flees from them, until the apāna, the down-going breath, seizes it: so food is eaten by breath, and all beings live by it (1.2.4–5, 1.3.5–9). Then the Self considers its own absence — &#x27;if speech is spoken without me, breath breathed without me, what am I?&#x27; — and, splitting the suture of the skull (the vidṛti, &#x27;this is the door called the splitting&#x27;), it enters (1.3.11–12). The entered Self sees the great Being and, seeing it face to face, calls it idam — &#x27;this I have seen&#x27; — from which, the text says, comes the god&#x27;s hidden name Idandra, for the gods love the indirect (1.3.13–14).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ऐतरेयाची सुरुवात उपनिषदांमधील सर्वांत मितभाष्य सृष्टिवर्णनाने होते: &#x27;आत्माच खरोखर प्रारंभी हे (विश्व) एकटा होता; दुसरे काहीही मुळी डोळे मिचकावत नव्हते. त्याने विचार केला: मी आता लोक निर्माण करावेत&#x27; (1.1.1). तो जे लोक निर्माण करतो ते चार आहेत आणि विलक्षण — अम्भस्, आकाशाच्या वरचे पाणी; मरीचि, प्रकाशकिरणांचा प्रदेश; मर, मर्त्य पृथ्वी; आपः, खालचे पाणी (1.1.2) — आणि पाण्यातून तो एक पुरुष बाहेर काढतो आणि त्याची छिद्रे फुटून बाहेर येईपर्यंत अंड्याप्रमाणे त्याला उबवत बसतो: मुख व वाणी व अग्नी, नाकपुड्या व प्राण व वायू, डोळे व दृष्टी व सूर्य, अगदी हृदय व मन व चंद्रापर्यंत, आणि नाभी, अपान व मृत्यूपर्यंत (1.2.1–3). विश्व आणि पुरुष हा दोन दिशांनी वाचलेला एकच आराखडा आहे.</p><p>अध्यायाचा दुसरा अर्ध खाण्याविषयी आहे. देवता, एकदा स्थापित झाल्यावर, क्षुधा व तृष्णेने ग्रासल्या जातात आणि अन्नाची मागणी करतात; आत्मा आकार घडवतो — गाय, घोडा, मनुष्य — आणि प्रत्येकात इंद्रिये त्यांच्यापासून पळून जाणाऱ्या अन्नाला पकडण्याचा प्रयत्न करतात आणि अपयशी ठरतात, अपान — खाली जाणारा प्राण — ते पकडेपर्यंत: अशा प्रकारे अन्न प्राणाकडून खाल्ले जाते, आणि सर्व प्राणी त्यावर जगतात (1.2.4–5, 1.3.5–9). मग आत्मा आपल्या अनुपस्थितीचा विचार करतो — &#x27;माझ्याशिवाय वाणी बोलली गेली, माझ्याशिवाय प्राण घेतला गेला, तर मी काय आहे?&#x27; — आणि कवटीचा सांधा (विदृति, &#x27;फोडणे नावाचे हे द्वार&#x27;) फोडून तो प्रवेश करतो (1.3.11–12). प्रवेश केलेला आत्मा त्या महान सत्तेला पाहतो आणि तिला समोरासमोर पाहून तिला इदम् म्हणतो — &#x27;हे मी पाहिले&#x27; — ज्यावरून, ग्रंथ म्हणतो, देवाचे लपलेले नाव इदन्द्र आले, कारण देवांना अप्रत्यक्ष प्रिय आहे (1.3.13–14).</p></div>
+<ul class="themes lang-en"><li>&#x27;The Self alone was this in the beginning&#x27; (1.1.1)</li><li>Creation by resolve: the four worlds (1.1.2)</li><li>The cosmic Person: openings, powers, deities (1.2.1–3)</li><li>Hunger and thirst demand food (1.2.4)</li><li>Food flees every sense and is seized by apāna (1.3.5–9)</li><li>The Self enters by the crown — the door called vidṛti (1.3.12)</li></ul><ul class="themes lang-mr"><li>&#x27;प्रारंभी आत्मा एकटाच हे (विश्व) होता&#x27; (1.1.1)</li><li>संकल्पाने सृष्टी: चार लोक (1.1.2)</li><li>वैश्विक पुरुष: छिद्रे, शक्ती, देवता (1.2.1–3)</li><li>क्षुधा व तृष्णा अन्नाची मागणी करतात (1.2.4)</li><li>अन्न प्रत्येक इंद्रियापासून पळून जाते आणि अपानाकडून पकडले जाते (1.3.5–9)</li><li>आत्मा माथ्यातून प्रवेश करतो — विदृति नावाचे द्वार (1.3.12)</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="23"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">mantra</span><span class="bl-mr lang-mr">मंत्र</span> <input name="k" type="number" min="1" max="23" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Mantras</span><span class="bl-mr lang-mr">मंत्र</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.1</span><span class="bl-mr lang-mr">मंत्र 1.1.1</span></span>
+  <span><span class="deva verse-first">आत्मा वा इदमेक एवाग्र आसीत् ।</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.2</span><span class="bl-mr lang-mr">मंत्र 1.1.2</span></span>
+  <span><span class="deva verse-first">एवमीक्षित्वा आलोच्य</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.3</span><span class="bl-mr lang-mr">मंत्र 1.1.3</span></span>
+  <span><span class="deva verse-first">सर्वप्राणिकर्मफलोपादानाधिष्ठानभूतांश्चतुरो लोकान् सृष्ट्वा</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.4</span><span class="bl-mr lang-mr">मंत्र 1.1.4</span></span>
+  <span><span class="deva verse-first">तमभ्यतपत् ।</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.2.1</span><span class="bl-mr lang-mr">मंत्र 1.2.1</span></span>
+  <span><span class="deva verse-first">ता एता देवताः सृष्टा अस्मिन्महत्यर्णवे प्रापतन् ।</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.2.2</span><span class="bl-mr lang-mr">मंत्र 1.2.2</span></span>
+  <span><span class="deva verse-first">एवमुक्त ईश्वरः</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.2.3</span><span class="bl-mr lang-mr">मंत्र 1.2.3</span></span>
+  <span><span class="deva verse-first">सर्वप्रत्याख्याने</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.2.4</span><span class="bl-mr lang-mr">मंत्र 1.2.4</span></span>
+  <span><span class="deva verse-first">तथास्त्वित्यनुज्ञां प्रतिलभ्येश्वरस्य नगर्यामिव बलाधिकृतादयः</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.2.5</span><span class="bl-mr lang-mr">मंत्र 1.2.5</span></span>
+  <span><span class="deva verse-first">एवं लब्धाधिष्ठानासु देवतासु</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.1</span><span class="bl-mr lang-mr">मंत्र 1.3.1</span></span>
+  <span><span class="deva verse-first">स ईक्षतेमे नु लोकाश्च लोकपालाश्च ।</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.2</span><span class="bl-mr lang-mr">मंत्र 1.3.2</span></span>
+  <span><span class="deva verse-first">सोऽपोऽभ्यतपत् ।</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.3</span><span class="bl-mr lang-mr">मंत्र 1.3.3</span></span>
+  <span><span class="deva verse-first">तदेनत्सृष्टं पराङत्यजिघांसत् ।</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.4</span><span class="bl-mr lang-mr">मंत्र 1.3.4</span></span>
+  <span><span class="deva verse-first">समानमुत्तरम्</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.5</span><span class="bl-mr lang-mr">मंत्र 1.3.5</span></span>
+  <span><span class="deva verse-first">तच्चक्षुषाजिघृक्षत् ।</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.6</span><span class="bl-mr lang-mr">मंत्र 1.3.6</span></span>
+  <span><span class="deva verse-first">तच्छ्रोत्रेणाजिघृक्षत् ।</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.7</span><span class="bl-mr lang-mr">मंत्र 1.3.7</span></span>
+  <span><span class="deva verse-first">तत्त्वचाजिघृक्षत् ।</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.8</span><span class="bl-mr lang-mr">मंत्र 1.3.8</span></span>
+  <span><span class="deva verse-first">तन्मनसाजिघृक्षत् ।</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.9</span><span class="bl-mr lang-mr">मंत्र 1.3.9</span></span>
+  <span><span class="deva verse-first">तच्छिश्नेनाजिघृक्षत् ।</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.10</span><span class="bl-mr lang-mr">मंत्र 1.3.10</span></span>
+  <span><span class="deva verse-first">तदपानेनाजिघृक्षत् ।</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.11</span><span class="bl-mr lang-mr">मंत्र 1.3.11</span></span>
+  <span><span class="deva verse-first">स ईक्षत कथं न्विदं मदृते स्यादिति ।</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.12</span><span class="bl-mr lang-mr">मंत्र 1.3.12</span></span>
+  <span><span class="deva verse-first">एवमीक्षित्वा न तावन्मद्भृत्यस्य प्राणस्य मम सर्वार्थाधिकृतस्य प्रवेशमार्गेण प्रपदाभ्यामधः प्रपद्ये ।</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.13</span><span class="bl-mr lang-mr">मंत्र 1.3.13</span></span>
+  <span><span class="deva verse-first">स जातो भूतान्यभिव्यैख्यत्किमिहान्यं वावदिषदिति ।</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.3.14</span><span class="bl-mr lang-mr">मंत्र 1.3.14</span></span>
+  <span><span class="deva verse-first">यस्मादिदमित्येव यत्साक्षादपरोक्षाद्ब्रह्म सर्वान्तरमपश्यत्परोक्षेण</span></span>
+</a>
+<div class="pagenav"><a href="../index.html"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div>Aitareya library</div></a><a class="next" href="../aitareya-02/index.html"><div class="lbl">Next kha&#x1e47;&#x1e0d;a &rarr;</div><div>Adhyāya 2 — The Three Births</div></a></div>
+
+<div class="jayjay end deva">॥ वाङ्मे मनसि प्रतिष्ठिता ॥</div>
+<div class="footer"><span class="bl-en lang-en">Aitareya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">ऐतरेय उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'aitareya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>
